@@ -43,3 +43,7 @@ The browser connection became unavailable during a final follow-up check after a
 ## Presentation revision checks
 
 Viewed the updated splash at 1440 × 1000 and 390 × 844. The desktop headline fits one line and the phone layout wraps without horizontal overflow. Verified all six technology media areas are 230px high, with subject labels first; missing images have explicit placeholders. Scale controls measured about 47px high on desktop. No copy-email buttons remain. Side-arrow carousel changed from example 1 to example 2. JavaScript syntax and whitespace checks passed.
+
+## Heading and controls revision
+
+Checked the two-line splash at 1440 × 1000 and 390 × 844. First line is white and 15% larger; second line retains its previous size and highlight colour. Phone layout has no horizontal overflow. Brand subtitle has normal font weight (400). Verified no custom pause-animation or copy-email buttons remain, the blank Collaborators disclosure opens, and the chevron carousel advances to example 2. Research scale labels are centred and vertical padding increased from .30rem to .33rem. Native video controls remain available.

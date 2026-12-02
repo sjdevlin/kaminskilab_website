@@ -18,3 +18,10 @@ h1{font-size:max(1rem,calc(clamp(2.8rem,6.4vw,5.6rem)*.75))}h2{font-size:max(1re
 @media(min-width:1100px){.hero-content{width:min(1320px,calc(100% - 6rem))}.hero h1{white-space:nowrap;font-size:clamp(1rem,2.05vw,2.8rem)}}
 @media(max-width:699px){.carousel{padding-inline:2rem}.carousel-controls button{width:30px;height:44px}.slide-count{right:2rem}.hero{min-height:700px}.brand{font-size:1.25rem}.brand span{font-size:.6rem;letter-spacing:.06em}}
 .scale button{line-height:1.1;min-height:44px}.scale small{line-height:1.1}
+/* Final wording and control adjustments. */
+.brand{text-transform:none}.brand span{font-weight:400;text-transform:uppercase}
+.hero h1 span{display:block;letter-spacing:inherit;line-height:1.2;margin:0;font-size:1em}.hero h1 .hero-first{font-size:1.15em;color:#fff}.hero h1 .hero-second{color:#a4e5db;margin-top:.3em}.hero h1{white-space:normal}
+.scale button{padding-block:.33rem;text-align:center}
+.carousel-controls button{font-size:2rem;line-height:1}.carousel-controls button span{display:block;line-height:1}
+.collaborators-content{min-height:1rem}
+@media(min-width:1100px){.hero h1 span{white-space:nowrap}}
