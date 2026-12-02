@@ -53,3 +53,9 @@ Checked the two-line splash at 1440 × 1000 and 390 × 844. First line is white 
 Replaced the minified stylesheet and accumulated revision blocks with labelled component sections and consolidated responsive rules. Removed obsolete example, pause/copy button and undo rules. Simplified the heading clamp formulas and introduced --hero-heading-size to make the hero's inherited sizing explicit. Only the functional hidden-attribute rule retains !important.
 
 Compared 30 computed style properties across about 2,000 homepage elements at 390px, 800px and 1440px viewport widths before and after: no differences. This is a behaviour-preserving refactor; no markup or content changed. The hero contains an h1, not an h2. Its two spans inherit the hero heading size, with hero-first scaled to 1.15em.
+
+## Portrait, font and hero-width corrections
+
+Removed the embedded people stylesheet from index.html and consolidated its current layout into the people section and existing responsive block in styles.css. Removed obsolete leadership/assistant overrides, serif font choices and circular portrait styling. All text inherits Inter with the existing system sans-serif fallback. Preserved all page content and uploaded assets; verified index.html is identical after excluding the removed style block.
+
+Browser checks at 1440px and 390px confirmed the text family is consistently Inter/system-ui/sans-serif, portrait border radius is 0px, Clemens' portrait is larger than Karen's, and there is no page-level horizontal overflow. Hero introduction width is 720px at a 1440px viewport; below 800px it fills the available content width (335px on the checked phone viewport). Other text-width caps and letter-spacing declarations remain absent.
