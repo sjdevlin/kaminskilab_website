@@ -1,6 +1,6 @@
 :root {
   --hero-heading-size: clamp(2.31rem, 5.28vw, 4.62rem);
-  --explore-heading-size: clamp(1.275rem, 1.95vw, 1.8rem);
+  --explore-heading-size: 1.125rem;
 }
 
 /* Kaminski Lab — shared site styles. Base components first; responsive rules last. */
@@ -137,7 +137,7 @@ h2 {
 
 h3 {
   margin: 0 0 1rem;
-  font-size: 1.125rem;
+  font-size: var(--explore-heading-size);
 }
 
 .section-intro {
@@ -205,7 +205,7 @@ article[id] {
 }
 
 .note {
-  font-size: var(--explore-heading-size);
+  font-size: .875rem;
   opacity: .8;
 }
 
