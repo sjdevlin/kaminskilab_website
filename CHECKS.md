@@ -59,3 +59,9 @@ Compared 30 computed style properties across about 2,000 homepage elements at 39
 Removed the embedded people stylesheet from index.html and consolidated its current layout into the people section and existing responsive block in styles.css. Removed obsolete leadership/assistant overrides, serif font choices and circular portrait styling. All text inherits Inter with the existing system sans-serif fallback. Preserved all page content and uploaded assets; verified index.html is identical after excluding the removed style block.
 
 Browser checks at 1440px and 390px confirmed the text family is consistently Inter/system-ui/sans-serif, portrait border radius is 0px, Clemens' portrait is larger than Karen's, and there is no page-level horizontal overflow. Hero introduction width is 720px at a 1440px viewport; below 800px it fills the available content width (335px on the checked phone viewport). Other text-width caps and letter-spacing declarations remain absent.
+
+## Simpler paragraphs and smaller leader portrait
+
+Removed leader-bio, support-bio and support-role paragraph classes and their special rules; contact links reuse the existing email class. Clemens' portrait is reduced by 25%: 340px to 255px on desktop, 240px to 180px on phones. His name is now 24px. The hero-first size is the shared upper limit for other large headings, including profile-page h1 headings.
+
+Browser checks at 390, 800, 1100 and 1440px found no rendered homepage text larger than hero-first and no horizontal page overflow. Portrait widths and the 24px name size were verified at each breakpoint. No page content or image files were replaced.
