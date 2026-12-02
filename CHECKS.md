@@ -65,3 +65,7 @@ Browser checks at 1440px and 390px confirmed the text family is consistently Int
 Removed leader-bio, support-bio and support-role paragraph classes and their special rules; contact links reuse the existing email class. Clemens' portrait is reduced by 25%: 340px to 255px on desktop, 240px to 180px on phones. His name is now 24px. The hero-first size is the shared upper limit for other large headings, including profile-page h1 headings.
 
 Browser checks at 390, 800, 1100 and 1440px found no rendered homepage text larger than hero-first and no horizontal page overflow. Portrait widths and the 24px name size were verified at each breakpoint. No page content or image files were replaced.
+
+## Header logo
+
+Added the approved Airy-pattern logo to the left of the two-line brand. Its height is derived from the title/subtitle font sizes and line height, so it follows both responsive sizes. Browser measurements: logo 44.72px versus text 44.71px at 1440px viewport; both 38.48px at 390px. Confirmed image loaded and no horizontal page overflow. Logo alt is empty because the adjacent brand text already supplies the home link's accessible name. Page content otherwise unchanged.

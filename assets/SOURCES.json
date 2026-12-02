@@ -108,5 +108,10 @@
     "path": "images/technology/technology-cold.jpg",
     "source": "User-supplied Technology_cold.jpg",
     "sha256": "b9a9784ea653ab16387e969b0ada4b34c2a5932e5ab5c3383e77e9b8929168a1"
+  },
+  {
+    "path": "images/branding/kaminski-lab-logo.png",
+    "source": "User-approved Airy-pattern logo generated in this website review",
+    "sha256": "413010205c17ef72fc40d8482d5b6d1f690784ec82f7713ee7a5808c300f0bef"
   }
 ]

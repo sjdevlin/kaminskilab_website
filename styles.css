@@ -248,19 +248,33 @@ header {
 }
 
 .brand {
+  --brand-title-size: 1.5rem;
+  --brand-subtitle-size: .65rem;
+  --brand-line-height: 1.3;
+  display: inline-flex;
+  align-items: center;
+  gap: .7rem;
   color: #152c34;
   text-decoration: none;
   font-weight: 620;
-  font-size: 1.5rem;
-  line-height: 1.3;
+  font-size: var(--brand-title-size);
+  line-height: var(--brand-line-height);
   text-transform: none;
 }
 
 .brand span {
   display: block;
-  font-size: .65rem;
+  font-size: var(--brand-subtitle-size);
   font-weight: 400;
   text-transform: uppercase;
+}
+
+/* Logo height follows the two brand text line boxes at each breakpoint. */
+.brand-logo {
+  display: block;
+  height: calc((var(--brand-title-size) + var(--brand-subtitle-size)) * var(--brand-line-height));
+  width: auto;
+  flex: none;
 }
 
 nav {
@@ -1024,11 +1038,8 @@ footer a {
   }
 
   .brand {
-    font-size: 1.25rem;
-  }
-
-  .brand span {
-    font-size: .6rem;
+    --brand-title-size: 1.25rem;
+    --brand-subtitle-size: .6rem;
   }
 
 }
