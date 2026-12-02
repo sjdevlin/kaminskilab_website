@@ -39,3 +39,7 @@ The browser connection became unavailable during a final follow-up check after a
 - Static local paths, fragments and duplicate IDs checked across homepage, profile and method pages: passed. JavaScript syntax passed.
 - Video files retain H.264/yuv420p compatibility (cold-cell sample inspected). Viewport-triggered muted playback and pause controls are implemented; the embedded review browser did not confirm actual playback during inspection (readyState 0), so automatic playback needs checking in the reviewers' normal browsers. Native controls and poster images remain available.
 - Source images were retained at less aggressive display sizing rather than upscaled or artificially enhanced.
+
+## Presentation revision checks
+
+Viewed the updated splash at 1440 × 1000 and 390 × 844. The desktop headline fits one line and the phone layout wraps without horizontal overflow. Verified all six technology media areas are 230px high, with subject labels first; missing images have explicit placeholders. Scale controls measured about 47px high on desktop. No copy-email buttons remain. Side-arrow carousel changed from example 1 to example 2. JavaScript syntax and whitespace checks passed.
