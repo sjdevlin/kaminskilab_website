@@ -98,5 +98,15 @@
     "path": "video/research-scale-molecule-er-tracking.mp4",
     "source": "https://www.kaminskilab.org/assets/video/research-scale-molecule-er-tracking.mp4",
     "sha256": "cbdaf315458076cea736d6b8d4c29683f785e572f6aa7d88ec278ef277a20513"
+  },
+  {
+    "path": "images/technology/technology-sim.png",
+    "source": "User-supplied Technology_SIM.png",
+    "sha256": "2abe17d5faa814793c023975d635f49b4c137aefefac2a026f2d7fa7449307b4"
+  },
+  {
+    "path": "images/technology/technology-cold.jpg",
+    "source": "User-supplied Technology_cold.jpg",
+    "sha256": "b9a9784ea653ab16387e969b0ada4b34c2a5932e5ab5c3383e77e9b8929168a1"
   }
 ]
