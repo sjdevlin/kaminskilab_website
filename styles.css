@@ -500,6 +500,12 @@ nav a:hover, nav a[aria-current] {
   background: #061a20;
 }
 
+/* Preserve the complete scientific images, including the cold-image scale bar. */
+.tech .technology-scientific-image {
+  object-fit: contain;
+  background: #000;
+}
+
 .tech>div {
   padding-top: 1.25rem;
 }
