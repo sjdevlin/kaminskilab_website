@@ -47,3 +47,9 @@ Viewed the updated splash at 1440 × 1000 and 390 × 844. The desktop headline f
 ## Heading and controls revision
 
 Checked the two-line splash at 1440 × 1000 and 390 × 844. First line is white and 15% larger; second line retains its previous size and highlight colour. Phone layout has no horizontal overflow. Brand subtitle has normal font weight (400). Verified no custom pause-animation or copy-email buttons remain, the blank Collaborators disclosure opens, and the chevron carousel advances to example 2. Research scale labels are centred and vertical padding increased from .30rem to .33rem. Native video controls remain available.
+
+## Stylesheet consolidation
+
+Replaced the minified stylesheet and accumulated revision blocks with labelled component sections and consolidated responsive rules. Removed obsolete example, pause/copy button and undo rules. Simplified the heading clamp formulas and introduced --hero-heading-size to make the hero's inherited sizing explicit. Only the functional hidden-attribute rule retains !important.
+
+Compared 30 computed style properties across about 2,000 homepage elements at 390px, 800px and 1440px viewport widths before and after: no differences. This is a behaviour-preserving refactor; no markup or content changed. The hero contains an h1, not an h2. Its two spans inherit the hero heading size, with hero-first scaled to 1.15em.
