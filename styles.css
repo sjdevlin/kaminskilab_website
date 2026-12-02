@@ -325,6 +325,11 @@ nav a:hover, nav a[aria-current] {
   z-index: -1;
 }
 
+/* Hero copy uses half the viewport, expanding to available width on narrow screens. */
+.hero .intro {
+  width: min(50vw, 100%);
+}
+
 .hero-content {
   grid-column: 1;
   grid-row: 1;
@@ -679,6 +684,128 @@ details[open]>summary {
   min-height: 1rem;
 }
 
+/* Group leader and executive assistant — shared font, rectangular portraits. */
+
+#people {
+  background: #fff;
+}
+
+#people .leader-group {
+  margin-block: 2.5rem 3.5rem;
+}
+
+#people .visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+#people .person.leader {
+  display: grid;
+  grid-template-columns: minmax(200px,340px) 1fr;
+  gap: clamp(2rem,5vw,5rem);
+  align-items: start;
+  padding: 0;
+  border: 0;
+}
+
+#people .leader-photo {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 0;
+  border: 0;
+  margin: 0;
+}
+
+#people .leader-eyebrow {
+  margin: 0 0 .6rem;
+  font-size: .875rem;
+  font-weight: 650;
+  text-transform: uppercase;
+  color: #1f8f74;
+}
+
+#people .leader-name {
+  margin: 0 0 1.6rem;
+  font-size: clamp(1.9rem,3.4vw,3rem);
+  font-weight: 620;
+  line-height: 1.15;
+}
+
+#people .leader-name a,#people .support-name a {
+  color: #132228;
+  text-decoration: none;
+}
+
+#people .leader-name a:hover,#people .support-name a:hover {
+  text-decoration: underline;
+}
+
+#people .leader-titles {
+  list-style: none;
+  margin: 0 0 1.6rem;
+  padding: 0;
+  color: #55666d;
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+#people .leader-bio {
+  margin: 0 0 1.6rem;
+  font-size: 1.125rem;
+  line-height: 1.75;
+  color: #17252b;
+}
+
+#people .leader-email {
+  display: inline-block;
+  color: #1f8f74;
+  font-size: 1.05rem;
+  overflow-wrap: anywhere;
+}
+
+#people .person.support-card {
+  display: grid;
+  grid-template-columns: 150px 1fr;
+  gap: 2rem;
+  align-items: start;
+  margin-top: 3rem;
+  padding: 2rem 2.25rem;
+  border: 1px solid #dbe3e6;
+  border-radius: 0;
+  background: #f7f9fa;
+}
+
+#people .support-card img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 0;
+  margin: 0;
+}
+
+#people .support-name {
+  margin: 0 0 .3rem;
+  font-size: 1.45rem;
+  font-weight: 620;
+}
+
+#people .support-role {
+  margin: 0 0 1rem;
+  color: #55666d;
+}
+
+#people .support-bio {
+  margin: 0 0 1rem;
+  font-size: 1.05rem;
+  line-height: 1.75;
+}
+
 /* Tables and publications */
 
 .table-scroll {
@@ -975,6 +1102,29 @@ footer a {
 }
 
 @media (max-width:799px) {
+  .hero .intro {
+    width: 100%;
+  }
+
+  #people .person.leader {
+    grid-template-columns: 1fr;
+  }
+
+  #people .leader-photo {
+    max-width: 240px;
+  }
+
+  #people .person.support-card {
+    grid-template-columns: 1fr;
+    padding: 1.5rem;
+  }
+
+  #people .support-card img {
+    width: 120px;
+    height: 120px;
+  }
+
+
   .js nav {
     display: none;
     width: 100%;
@@ -1047,17 +1197,4 @@ footer a {
     scroll-behavior: auto;
   }
 
-}
-
-/* Group leadership: a lead profile with a subordinate assistant card. */
-.leadership .people-grid { display: block; }
-.person.leader { display: grid; grid-template-columns: minmax(180px, 300px) 1fr; gap: 2rem; }
-.person.leader img { width: 100%; height: auto; border-radius: 0; }
-.person.leader h3 { font-size: var(--explore-heading-size); }
-.person.assistant { margin-left: min(332px, 28%); padding: 1.5rem; background: #eff5f5; }
-.person.assistant img { width: 110px; height: 130px; border-radius: 0; }
-@media (max-width: 699px) {
-  .person.leader { grid-template-columns: 1fr; }
-  .person.leader img { width: min(260px, 100%); }
-  .person.assistant { margin-left: 0; }
 }
