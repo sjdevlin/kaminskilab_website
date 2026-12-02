@@ -54,3 +54,13 @@ Media and Inter font were copied from the lab's existing public prototype for th
 Open `index.html` directly, or serve this folder with a static web server. No package installation or build is required. All internal paths are relative so the draft works under a GitHub project subpath. Opening the file locally is sufficient for the interactions; video codec support depends on the browser.
 
 No analytics, accounts, trackers, forms or backend are added. `noindex,nofollow` is a search indexing request, not an access restriction. The requested repository is public, including review branches.
+
+## Feedback revision — 2 December 2026
+
+The subsequent reviewed brief supersedes the original presentation choices above. The update uses prominent section names, a contained opening image, research carousels, dedicated method pages, grouped people with expertise filtering, five initial publications, a hardware disclosure, and dated news before Gallery. Recruitment is now fully within People; it no longer links into the old recruitment page. Repeated technology images were removed where no distinct instrument photograph was available.
+
+Research questions were aligned with the actual pictured data: ER protein trajectories and lifetime imaging in a moving worm. The instrument-development example was removed from Research. The cold-cell example links specifically to cold microscopy.
+
+Method pages are concise draft explanations plus relevant family capabilities, contacts and filtered publications. They do not assert that every listed method uses all capabilities in its family. Detailed instrument specifications, project mapping and approved instrument photographs still require group contributions. Molecular-machine and organism scales currently have one verified example each, so carousel controls are hidden there rather than fabricating more content. Photography, unrecorded expertise, alumni updates and publication author policy remain outstanding. Expertise filters are conservative and should be reviewed by members.
+
+The three dated news items are retained from the original prototype; news ownership and future maintenance still need agreement. Square media corners remain. The main technology cards retain their arrangement, supplemented by the comprehensive capability table copied from the original facilities page; no instrument counts are invented.

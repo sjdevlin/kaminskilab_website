@@ -29,3 +29,13 @@ Checked 2 December 2026.
 - No broken image elements observed in the loaded page.
 
 The browser connection became unavailable during a final follow-up check after adding direct technology-to-publication filter links and hiding the redundant desktop menu button. Those small additions passed syntax/source checks, but their final browser retest could not complete. Individual profile destinations passed file/link checks; their rendered layout was not independently browser-tested. Movie playback, all external DOI/download links, reduced-motion preference and screen-reader operation were not exhaustively tested. This is a review draft, not an accessibility certification or a fully audited publication database.
+
+## Feedback revision checks
+
+- Viewed at 390 × 844 and 1440 × 1000; phone document width stayed within the viewport.
+- Research carousel moved between examples; scale selection reset visible panels correctly. Confirmed a method link opens the dedicated DNA-PAINT page.
+- Technology AI publication link applied its filter (9 matching records, 5 initially visible). Clearing it and expanding showed 25 of 276.
+- Biology expertise filtering showed 3 members; reset restored all 13.
+- Static local paths, fragments and duplicate IDs checked across homepage, profile and method pages: passed. JavaScript syntax passed.
+- Video files retain H.264/yuv420p compatibility (cold-cell sample inspected). Viewport-triggered muted playback and pause controls are implemented; the embedded review browser did not confirm actual playback during inspection (readyState 0), so automatic playback needs checking in the reviewers' normal browsers. Native controls and poster images remain available.
+- Source images were retained at less aggressive display sizing rather than upscaled or artificially enhanced.
