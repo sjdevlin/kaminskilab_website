@@ -1,0 +1,31 @@
+# Draft verification
+
+Checked 2 December 2026.
+
+## Workshop and source content
+
+- Complete attached morning transcript reviewed through the final publication discussion; source line references and unresolved choices recorded in REVIEW.md.
+- Introductory paragraph retained verbatim from the live prototype.
+- 5 scale panels, 13 current people, 97 graduate/former-role records and all 276 publications retained.
+- Unknown expertise, portraits, alumni dates and affiliations are not fabricated.
+- All 20 copied assets downloaded successfully; original URLs and content digests are recorded in assets/SOURCES.json.
+
+## Static checks
+
+- JavaScript syntax check passed.
+- All local HTML references, media paths and fragment destinations checked; no missing files, missing anchors or duplicate IDs.
+- Local HTTP preview returned 200.
+- No domain file or deployment workflow added.
+
+## Browser checks
+
+- Viewed opening page at phone (390 × 844) and desktop (1440 × 1000) widths.
+- No page-level horizontal overflow observed at the phone width. Alumni table scrolls inside its own region.
+- Research tabs change visible panel; Right Arrow keyboard navigation advances the scale and hides the previous panel.
+- Publication search: “ERnet” returns 1 match; an unmatched query returns 0.
+- Combined year 2025 and AI topic filters return 2 matches.
+- Alumni expands and exposes all 97 records.
+- Phone menu opens and closes after selecting a section link.
+- No broken image elements observed in the loaded page.
+
+The browser connection became unavailable during a final follow-up check after adding direct technology-to-publication filter links and hiding the redundant desktop menu button. Those small additions passed syntax/source checks, but their final browser retest could not complete. Individual profile destinations passed file/link checks; their rendered layout was not independently browser-tested. Movie playback, all external DOI/download links, reduced-motion preference and screen-reader operation were not exhaustively tested. This is a review draft, not an accessibility certification or a fully audited publication database.

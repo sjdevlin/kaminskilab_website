@@ -1,0 +1,102 @@
+[
+  {
+    "path": "fonts/inter-latin-wght-normal.woff2",
+    "source": "https://www.kaminskilab.org/assets/fonts/inter-latin-wght-normal.woff2",
+    "sha256": "3100e775e8616cd2611beecfa23a4263d7037586789b43f035236a2e6fbd4c62"
+  },
+  {
+    "path": "images/home/home-banner-er-network.jpg",
+    "source": "https://www.kaminskilab.org/assets/images/home/home-banner-er-network.jpg",
+    "sha256": "b72fd414e95f7ada9e35c5927e2a28d8f714b92287be1d1df7c313caf0a3982f"
+  },
+  {
+    "path": "images/home/home-gallery-cold-mitochondria-poster.jpg",
+    "source": "https://www.kaminskilab.org/assets/images/home/home-gallery-cold-mitochondria-poster.jpg",
+    "sha256": "6acfed68115bf52c5438699874067351a4496d9f0893a0c8536ba0d00c85753a"
+  },
+  {
+    "path": "images/home/home-gallery-sars-cov-2.jpg",
+    "source": "https://www.kaminskilab.org/assets/images/home/home-gallery-sars-cov-2.jpg",
+    "sha256": "e6209d400ae76c0e114ab1f9ade9d21c12738151e7251070958dc8ce297f33c5"
+  },
+  {
+    "path": "images/home/home-gallery-worm-flim.jpg",
+    "source": "https://www.kaminskilab.org/assets/images/home/home-gallery-worm-flim.jpg",
+    "sha256": "74a35f3059b4f93a7bd5c1cc3d6ff66ef1bc8e8371088b556a9d38a89ad7dcd2"
+  },
+  {
+    "path": "images/people/people-clemens-kaminski.jpg",
+    "source": "https://www.kaminskilab.org/assets/images/people/people-clemens-kaminski.jpg",
+    "sha256": "621f2228e8cbb0a097b3e8a58e1961aded3e0f9c45dbdd0da64537de4e5ebe9a"
+  },
+  {
+    "path": "images/people/people-karen-scrivener.jpg",
+    "source": "https://www.kaminskilab.org/assets/images/people/people-karen-scrivener.jpg",
+    "sha256": "4be246f962960bbea52ee34b4f2b83878a5500ce536b4b511f64cb59a345c3ce"
+  },
+  {
+    "path": "images/research/research-project-alzheimers-fibrils.jpg",
+    "source": "https://www.kaminskilab.org/assets/images/research/research-project-alzheimers-fibrils.jpg",
+    "sha256": "a7971a7e662e7a9ec552deebe229484972a3bfe78670531ff06389fcafccae44"
+  },
+  {
+    "path": "images/research/research-project-lightsheet-neurons.jpg",
+    "source": "https://www.kaminskilab.org/assets/images/research/research-project-lightsheet-neurons.jpg",
+    "sha256": "edebd914051e12aa206350eee807e4573000a558894ed11a7c42638013552041"
+  },
+  {
+    "path": "images/research/research-project-robotic-brain-section.jpg",
+    "source": "https://www.kaminskilab.org/assets/images/research/research-project-robotic-brain-section.jpg",
+    "sha256": "76e5a1dc5ed4c83d222657d90188b2ef0751e791dbea803259147658d8874ad7"
+  },
+  {
+    "path": "images/research/research-scale-cell-mitosis.jpg",
+    "source": "https://www.kaminskilab.org/assets/images/research/research-scale-cell-mitosis.jpg",
+    "sha256": "f331951d89bbb7b46c05c89f3afedec473e7f73c8cc5ca5d16668505b11a9587"
+  },
+  {
+    "path": "images/research/research-scale-machine-lysosomes.jpg",
+    "source": "https://www.kaminskilab.org/assets/images/research/research-scale-machine-lysosomes.jpg",
+    "sha256": "1f53e5e825e9dca94d24c07685e5bb2de132255b73bb27e66d1903d13d585df9"
+  },
+  {
+    "path": "images/research/research-scale-molecule-er-lumen-tracks.jpg",
+    "source": "https://www.kaminskilab.org/assets/images/research/research-scale-molecule-er-lumen-tracks.jpg",
+    "sha256": "71b21e53b8d4356c953f025c42ae3d75717afb5ae299b61b4b3486aa0714bb85"
+  },
+  {
+    "path": "images/research/research-scale-molecule-er-tracking.jpg",
+    "source": "https://www.kaminskilab.org/assets/images/research/research-scale-molecule-er-tracking.jpg",
+    "sha256": "8b2d6df4605c5f39c190ae9e17df58a55097dba43ff34086da17b54b4d42c8c1"
+  },
+  {
+    "path": "video/home-banner-er-network.mp4",
+    "source": "https://www.kaminskilab.org/assets/video/home-banner-er-network.mp4",
+    "sha256": "8c3195fa0860acd21aab3ad8b34a5a85c19e762c489d2db4e3ffda6251639635"
+  },
+  {
+    "path": "video/home-gallery-cold-mitochondria.mp4",
+    "source": "https://www.kaminskilab.org/assets/video/home-gallery-cold-mitochondria.mp4",
+    "sha256": "d921c506bd5b66bd06d1f9642421bb234c95b0de208d6ff1f47937bd2d925d64"
+  },
+  {
+    "path": "video/home-gallery-worm-flim.mp4",
+    "source": "https://www.kaminskilab.org/assets/video/home-gallery-worm-flim.mp4",
+    "sha256": "532893e2c1f51ee6eecaff46274b5af33957f0eaf75daa95ef56fb94ea3aaeb9"
+  },
+  {
+    "path": "video/research-scale-machine-lysosomes.mp4",
+    "source": "https://www.kaminskilab.org/assets/video/research-scale-machine-lysosomes.mp4",
+    "sha256": "54cf12a2996114a1464d6f0f5cb066ca656077d43c889c51326890edf4b684e4"
+  },
+  {
+    "path": "video/research-scale-molecule-er-lumen-tracks.mp4",
+    "source": "https://www.kaminskilab.org/assets/video/research-scale-molecule-er-lumen-tracks.mp4",
+    "sha256": "316df2423a579c1a6e8a9e1a2cc713031d70945d3b76262f990d9c46f284fadd"
+  },
+  {
+    "path": "video/research-scale-molecule-er-tracking.mp4",
+    "source": "https://www.kaminskilab.org/assets/video/research-scale-molecule-er-tracking.mp4",
+    "sha256": "cbdaf315458076cea736d6b8d4c29683f785e572f6aa7d88ec278ef277a20513"
+  }
+]
